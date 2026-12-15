@@ -1,0 +1,167 @@
+{
+ "rows": {
+  "BANK_ACCOUNTS": 1000,
+  "BANK_TRANSFERS": 5001,
+  "COUNTRIES": 9,
+  "CUSTOMERS": 900,
+  "ACCOUNT_OWNERS": 1000,
+  "DEVICES": 962,
+  "LOGINS": 5680,
+  "INVESTIGATION_CASES": 5,
+  "CASE_NOTES": 11
+ },
+ "self_loops": [
+  88,
+  850,
+  872
+ ],
+ "duplicate_pairs": 23,
+ "natural_cycles_by_accounts": {
+  "2": 15,
+  "3": 43,
+  "4": 140,
+  "5": 590
+ },
+ "high_amount_rings": {
+  "3": [
+   218,
+   312,
+   666
+  ],
+  "4": [
+   35,
+   656,
+   74,
+   534
+  ],
+  "5": [
+   131,
+   637,
+   145,
+   981,
+   316
+  ]
+ },
+ "high_amount_rings_found": [
+  [
+   35,
+   656,
+   74,
+   534
+  ],
+  [
+   131,
+   637,
+   145,
+   981,
+   316
+  ],
+  [
+   218,
+   312,
+   666
+  ]
+ ],
+ "mules": [
+  387,
+  934
+ ],
+ "in_degree_top5": [
+  [
+   387,
+   39
+  ],
+  [
+   934,
+   39
+  ],
+  [
+   135,
+   36
+  ],
+  [
+   534,
+   32
+  ],
+  [
+   380,
+   31
+  ]
+ ],
+ "pagerank_top5": [
+  [
+   387,
+   0.007303
+  ],
+  [
+   406,
+   0.006735
+  ],
+  [
+   135,
+   0.006727
+  ],
+  [
+   934,
+   0.006641
+  ],
+  [
+   397,
+   0.005702
+  ]
+ ],
+ "gift_transfers": 78,
+ "shared_device": {
+  "G1": {
+   "device": "D0274",
+   "accounts": [
+    590,
+    962,
+    529,
+    850
+   ]
+  },
+  "G2": {
+   "device": "D0669",
+   "accounts": [
+    162,
+    251,
+    89
+   ]
+  }
+ },
+ "sanctioned_customers": [
+  "C0061",
+  "C0157",
+  "C0243",
+  "C0339",
+  "C0396",
+  "C0397"
+ ],
+ "elevated_customers": [
+  "C0018",
+  "C0145",
+  "C0273",
+  "C0296",
+  "C0330",
+  "C0335",
+  "C0454",
+  "C0575",
+  "C0621",
+  "C0651"
+ ],
+ "high_risk_customers_inferred": 16,
+ "two_account_sanctioned": {
+  "customer": "C0061",
+  "accounts": [
+   252,
+   494
+  ]
+ },
+ "graphrag": {
+  "question": "口座387に送金している顧客のうち、架空の高リスク国に住むのは誰か",
+  "answer": "ニシムラ ダイキ",
+  "customer": "C0296",
+  "account": 162
+ }
+}

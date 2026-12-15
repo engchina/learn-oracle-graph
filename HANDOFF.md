@@ -28,7 +28,7 @@
 ## 调研结果（细节和链接在 `design/06-参考資料.md`）
 
 - **bank graph**：在 oracle-samples/oracle-graph 的 `shared/datasets/bank_graph/data/`，许可是 UPL。
-  - `BANK_ACCOUNTS`（ID, NAME, BALANCE）1,000 行，`BANK_TRANSFERS`（TXN_ID, SRC_ACCT_ID, DST_ACCT_ID, DESCRIPTION, AMOUNT）5,000 行。
+  - `BANK_ACCOUNTS`（ID, NAME, BALANCE）1,000 行，`BANK_TRANSFERS`（TXN_ID, SRC_ACCT_ID, DST_ACCT_ID, DESCRIPTION, AMOUNT）5,001 行（之前写成 5,000，已更正）。
   - Graph Studio 自带的笔记本「Getting Started: BANK_GRAPH」也用这份数据。
   - 有些 LiveLabs 用的是旧版 `BANK_TXNS`，列名是 from_acct_id/to_acct_id。
 - **金融犯罪调查示例**：`shared/demos/financial-crime-investigation-agent`，许可是 UPL。
@@ -43,7 +43,7 @@
 ## 下一步（按顺序）
 
 1. ~~定章立て~~（2026-12-15 完成）：tom 选了标准 24 章，又要求加 graph vector search，之后又加了第4部的 DeepWalk 图嵌入，最终全6部26章。第6部是 Select AI、ベクトル検索とグラフ、`DBMS_AI_GRAPHRAG`、AI エージェント。骨架已用 `make_skeleton.py` 生成到 `course/`。
-2. 定生成数据的细节（顾客数、埋入的环路的数量和大小、制裁国），写 `data/generate.py`，把正解补进 `design/02-シナリオとデータ.md` 的「埋め込む正解」。数据里要放官方的 `LICENSE.txt` 和出处。
+2. ~~定数据细节、写 `data/generate.py`~~（2026-12-15 完成）：金额 ×100 日元，顾客 900 人（100 人 2 口座），高风险/制裁国用虚构的 XY/XZ，环路用天然环 + 改了金额的高额环。正解在 `data/answers.json` 和 `design/02` 的「埋め込む正解」。官方 CSV 与 LICENSE 在 `data/official/`。
 3. 在实机上确认 `design/03-環境と前提.md` 的「実機で確かめること」：
    - 工作负载类型是否支持 Graph Studio。
    - 演习用户的 `GRAPH_DEVELOPER` 角色和 Database Actions 的开通。
