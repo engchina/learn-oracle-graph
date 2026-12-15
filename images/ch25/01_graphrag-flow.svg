@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" font-family="'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif" font-size="17" fill="#222">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="600" fill="#fff"/>
+
+  <!-- 作る -->
+  <text x="30" y="38" font-weight="bold">作る：CREATE_KNOWLEDGE_GRAPH</text>
+  <g stroke-width="2">
+    <rect x="30"  y="60" width="230" height="150" rx="8" fill="#f6f8fb" stroke="#9aa8bb"/>
+    <rect x="320" y="60" width="250" height="150" rx="8" fill="#fdf3e7" stroke="#c98a3a"/>
+    <rect x="630" y="60" width="250" height="150" rx="8" fill="#eef7ee" stroke="#4d8a4d"/>
+    <rect x="940" y="60" width="230" height="150" rx="8" fill="#f3eefb" stroke="#7d62b0"/>
+  </g>
+  <g font-size="16">
+    <text x="46" y="90" font-weight="bold">① 分割</text>
+    <text x="46" y="120">調査メモ（CASE_NOTES）</text>
+    <text x="46" y="146">を分割する</text>
+    <text x="46" y="182" fill="#555">11 のメモ → 11 の分割</text>
+
+    <text x="336" y="90" font-weight="bold">② 抽出（生成 AI）</text>
+    <text x="336" y="120">分割ごとにエンティティと</text>
+    <text x="336" y="146">関係を取り出し、説明を作る</text>
+    <text x="336" y="182" fill="#555">openai.gpt-oss-120b</text>
+
+    <text x="646" y="90" font-weight="bold">③ 埋め込み</text>
+    <text x="646" y="120">分割・エンティティ・関係</text>
+    <text x="646" y="146">をベクトルにし、索引を作る</text>
+    <text x="646" y="182" fill="#555">cohere.embed-v4.0</text>
+
+    <text x="956" y="90" font-weight="bold">④ 知識グラフ CASE_KG</text>
+    <text x="956" y="120">エンティティ 35</text>
+    <text x="956" y="146">関係 35</text>
+    <text x="956" y="182" fill="#555">（撮影の環境の値）</text>
+  </g>
+  <g stroke="#555" stroke-width="2.5" fill="none">
+    <path d="M262,135 L316,135" marker-end="url(#a)"/>
+    <path d="M572,135 L626,135" marker-end="url(#a)"/>
+    <path d="M882,135 L936,135" marker-end="url(#a)"/>
+  </g>
+
+  <!-- 問う -->
+  <text x="30" y="270" font-weight="bold">問う：QUERY_KNOWLEDGE_GRAPH</text>
+  <rect x="30" y="292" width="300" height="90" rx="8" fill="#fde2e0" stroke="#c0392b" stroke-width="2"/>
+  <text x="46" y="322" font-size="16" font-weight="bold">問い</text>
+  <text x="46" y="350" font-size="15">口座387に送金している顧客のうち、</text>
+  <text x="46" y="372" font-size="15">架空の高リスク国に住むのは誰か</text>
+
+  <g stroke-width="2">
+    <rect x="400" y="292" width="360" height="80" rx="8" fill="#f6f8fb" stroke="#9aa8bb"/>
+    <rect x="400" y="392" width="360" height="80" rx="8" fill="#fbf7f0" stroke="#c9a46a"/>
+    <rect x="400" y="492" width="360" height="80" rx="8" fill="#eef7ee" stroke="#4d8a4d"/>
+  </g>
+  <g font-size="16">
+    <text x="416" y="322" font-weight="bold">VECTOR</text>
+    <text x="416" y="350">問いに意味が近い分割を選ぶ</text>
+    <text x="416" y="422" font-weight="bold">GRAPH</text>
+    <text x="416" y="450">近いエンティティを起点に、関係をたどる</text>
+    <text x="416" y="522" font-weight="bold">HYBRID（既定）</text>
+    <text x="416" y="550">VECTOR と GRAPH の順位を合わせる</text>
+  </g>
+  <g stroke="#555" stroke-width="2" fill="none">
+    <path d="M332,337 L396,332" marker-end="url(#a)"/>
+    <path d="M332,345 L396,428" marker-end="url(#a)"/>
+    <path d="M332,355 L396,526" marker-end="url(#a)"/>
+    <path d="M762,332 L836,420" marker-end="url(#a)"/>
+    <path d="M762,432 L836,432" marker-end="url(#a)"/>
+    <path d="M762,532 L836,446" marker-end="url(#a)"/>
+  </g>
+  <rect x="840" y="380" width="330" height="110" rx="8" fill="#f3eefb" stroke="#7d62b0" stroke-width="2"/>
+  <g font-size="16">
+    <text x="856" y="410" font-weight="bold">回答の生成（generate_answer）</text>
+    <text x="856" y="438">選んだ分割を生成 AI に渡し、</text>
+    <text x="856" y="464">日本語の回答を作る</text>
+  </g>
+</svg>
