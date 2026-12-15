@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif" font-size="20" fill="#222">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="560" fill="#fff"/>
+  <text x="20" y="36" font-size="18" fill="#555">接頭辞 aml: は &lt;http://example.com/aml#&gt;（公式のデモと同じ IRI）</text>
+
+  <!-- ノード -->
+  <g stroke-width="2">
+    <ellipse cx="150" cy="200" rx="100" ry="40" fill="#eef4fb" stroke="#3a6ea5"/>
+    <ellipse cx="600" cy="200" rx="100" ry="40" fill="#eef4fb" stroke="#3a6ea5"/>
+    <ellipse cx="1050" cy="200" rx="100" ry="40" fill="#eef4fb" stroke="#3a6ea5"/>
+    <rect x="490" y="370" width="220" height="60" rx="30" fill="#fdf3e7" stroke="#c98a3a"/>
+    <rect x="925" y="370" width="250" height="60" rx="30" fill="#fdf3e7" stroke="#c98a3a"/>
+    <rect x="40" y="370" width="220" height="60" rx="30" fill="#fdf3e7" stroke="#c98a3a"/>
+    <rect x="490" y="56" width="220" height="44" fill="#f4f4f4" stroke="#888" stroke-dasharray="5 3"/>
+  </g>
+  <g text-anchor="middle" font-weight="bold">
+    <text x="150" y="207">aml:A162</text>
+    <text x="600" y="207">aml:C0296</text>
+    <text x="1050" y="207">aml:XY</text>
+    <text x="600" y="407">aml:Customer</text>
+    <text x="1050" y="407" font-size="17">aml:ElevatedJurisdiction</text>
+    <text x="150" y="407">aml:Account</text>
+  </g>
+  <text x="600" y="85" text-anchor="middle" font-size="17">"ニシムラ ダイキ"@ja</text>
+
+  <!-- 辺 -->
+  <g stroke="#555" stroke-width="2" fill="none">
+    <line x1="250" y1="200" x2="496" y2="200" marker-end="url(#a)"/>
+    <line x1="700" y1="200" x2="946" y2="200" marker-end="url(#a)"/>
+    <line x1="600" y1="240" x2="600" y2="366" marker-end="url(#a)"/>
+    <line x1="1050" y1="240" x2="1050" y2="366" marker-end="url(#a)"/>
+    <line x1="150" y1="240" x2="150" y2="366" marker-end="url(#a)"/>
+    <line x1="600" y1="160" x2="600" y2="104" marker-end="url(#a)"/>
+  </g>
+  <g font-size="16" text-anchor="middle" fill="#a33">
+    <text x="373" y="186">aml:ownedByPersonCustomer</text>
+    <text x="823" y="186">aml:hasResidenceCountry</text>
+    <text x="645" y="310">rdf:type</text>
+    <text x="1095" y="310">rdf:type</text>
+    <text x="195" y="310">rdf:type</text>
+    <text x="660" y="140">rdfs:label</text>
+  </g>
+
+  <!-- 凡例 -->
+  <g font-size="17">
+    <ellipse cx="60" cy="490" rx="28" ry="14" fill="#eef4fb" stroke="#3a6ea5" stroke-width="2"/>
+    <text x="100" y="496">もの（IRI）</text>
+    <rect x="250" y="476" width="56" height="28" rx="14" fill="#fdf3e7" stroke="#c98a3a" stroke-width="2"/>
+    <text x="318" y="496">クラス（IRI）</text>
+    <rect x="470" y="478" width="56" height="26" fill="#f4f4f4" stroke="#888" stroke-dasharray="5 3" stroke-width="2"/>
+    <text x="538" y="496">リテラル（値）</text>
+    <text x="700" y="496" fill="#a33">赤字＝述語（IRI）</text>
+    <text x="40" y="540">1 本の矢印が 1 つのトリプル（主語 述語 目的語）。例：aml:C0296  aml:hasResidenceCountry  aml:XY .</text>
+  </g>
+</svg>
