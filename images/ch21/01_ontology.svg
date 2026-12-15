@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif" font-size="17" fill="#222">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#555" stroke-width="1.2"/>
+    </marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#a33"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="640" fill="#fff"/>
+  <text x="20" y="32" font-size="16" fill="#555">クラス名の接頭辞 aml: は省略。下の行は rdfs:label の日本語のラベル</text>
+
+  <!-- クラス -->
+  <g stroke-width="2" fill="#fdf3e7" stroke="#c98a3a">
+    <rect x="130" y="55"  width="240" height="56" rx="28"/>
+    <rect x="130" y="175" width="240" height="56" rx="28"/>
+    <rect x="15"  y="295" width="230" height="56" rx="28"/>
+    <rect x="255" y="295" width="230" height="56" rx="28"/>
+    <rect x="560" y="55"  width="270" height="56" rx="28"/>
+    <rect x="545" y="175" width="300" height="56" rx="28"/>
+    <rect x="560" y="295" width="270" height="56" rx="28"/>
+    <rect x="930" y="55"  width="240" height="56" rx="28"/>
+    <rect x="930" y="175" width="240" height="56" rx="28"/>
+    <rect x="930" y="295" width="240" height="56" rx="28"/>
+    <rect x="930" y="415" width="240" height="56" rx="28"/>
+  </g>
+  <g text-anchor="middle" font-weight="bold" font-size="16">
+    <text x="250" y="80">Jurisdiction</text>
+    <text x="250" y="200">HighRiskJurisdiction</text>
+    <text x="130" y="320">SanctionedJurisdiction</text>
+    <text x="370" y="320">ElevatedJurisdiction</text>
+    <text x="695" y="80">InvestigationFinding</text>
+    <text x="695" y="200">RequiresEnhancedDueDiligence</text>
+    <text x="695" y="320">HighRiskCustomer</text>
+    <text x="1050" y="80">Customer</text>
+    <text x="1050" y="200">BusinessCustomer</text>
+    <text x="1050" y="320">Account</text>
+    <text x="1050" y="440">PersonalAccount</text>
+  </g>
+  <g text-anchor="middle" font-size="14" fill="#555">
+    <text x="250" y="100">国・地域</text>
+    <text x="250" y="220">高リスク国</text>
+    <text x="130" y="340">制裁対象国</text>
+    <text x="370" y="340">リスクの高い国</text>
+    <text x="695" y="100">調査の所見</text>
+    <text x="695" y="220">厳格な確認が要る</text>
+    <text x="695" y="340">高リスクの顧客</text>
+    <text x="1050" y="100">顧客</text>
+    <text x="1050" y="220">法人の顧客</text>
+    <text x="1050" y="340">口座</text>
+    <text x="1050" y="460">個人の口座</text>
+  </g>
+
+  <!-- rdfs:subClassOf（下のクラスから上のクラスへ） -->
+  <g stroke="#555" stroke-width="2" fill="none">
+    <line x1="250" y1="175" x2="250" y2="115" marker-end="url(#a)"/>
+    <line x1="130" y1="295" x2="210" y2="235" marker-end="url(#a)"/>
+    <line x1="370" y1="295" x2="290" y2="235" marker-end="url(#a)"/>
+    <line x1="695" y1="175" x2="695" y2="115" marker-end="url(#a)"/>
+    <line x1="695" y1="295" x2="695" y2="235" marker-end="url(#a)"/>
+    <line x1="1050" y1="175" x2="1050" y2="115" marker-end="url(#a)"/>
+  </g>
+
+  <!-- 同値なクラスの定義（owl:equivalentClass と owl:Restriction） -->
+  <g stroke="#a33" stroke-width="2" fill="#fbeeee" stroke-dasharray="6 4">
+    <rect x="520" y="400" width="350" height="86" rx="6"/>
+    <rect x="890" y="510" width="300" height="86" rx="6"/>
+  </g>
+  <g font-size="15" fill="#a33">
+    <text x="535" y="428">＝ 居住国（hasResidenceCountry）が</text>
+    <text x="535" y="452">　 HighRiskJurisdiction のどれかである</text>
+    <text x="535" y="476">　 もの（someValuesFrom）</text>
+    <text x="905" y="538">＝ 名義人（個人）</text>
+    <text x="905" y="562">　（ownedByPersonCustomer）が</text>
+    <text x="905" y="586">　 Customer のどれかであるもの</text>
+  </g>
+  <g stroke="#a33" stroke-width="2" fill="none">
+    <line x1="695" y1="351" x2="695" y2="398" stroke-dasharray="6 4"/>
+    <line x1="1050" y1="471" x2="1050" y2="508" stroke-dasharray="6 4"/>
+    <path d="M520,443 C420,443 300,420 260,235" stroke-dasharray="6 4" marker-end="url(#b)"/>
+  </g>
+
+  <!-- 凡例 -->
+  <g font-size="16">
+    <line x1="30" y1="560" x2="90" y2="560" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+    <text x="100" y="566">サブクラス（rdfs:subClassOf）：矢印の先のクラスの一種</text>
+    <rect x="30" y="590" width="60" height="26" rx="4" fill="#fbeeee" stroke="#a33" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="100" y="609">同値なクラスの定義（owl:equivalentClass）：この条件に当てはまれば、そのクラス</text>
+  </g>
+</svg>
