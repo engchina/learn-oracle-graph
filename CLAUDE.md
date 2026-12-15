@@ -27,7 +27,7 @@
 - 用 no.1-production-ready-suite 建的 Autonomous AI Database（和 learn-private-agent-factory 共用）。不要动 PAF 书用的用户和对象（AOBA、AOBA_RO、AOBA_KS 等）。
 - 没有 tom 明确同意，不删除任何环境资源：不做堆栈的 Destroy，不 DROP USER，不删 API 密钥。
 - 只为截图打开的表单，截完就取消，不保存。
-- 浏览器用 Windows 上的 Chrome（Claude in Chrome），不用 Claude 内置的浏览器。
+- 浏览器用 Windows 上的 Chrome，不用 Claude 内置的浏览器。截图用专用的 Chrome（CDP 端口 9333）+ `tools/shoot.py`，不用 Claude in Chrome 的截图（会缩小，还会带上调试提示条）。
 
 ## 构建
 
