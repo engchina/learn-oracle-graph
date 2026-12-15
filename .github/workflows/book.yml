@@ -1,0 +1,74 @@
+# 原稿の検査と、B5 判 PDF の組版
+name: book
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: 組んだ PDF を book/ に入れて、このブランチにコミットする
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: リンク・図のファイル名・書いてはいけない値
+        run: python tools/check.py
+      - name: 実行結果の欄が検証記録と一致しているか
+        run: python tools/fill_results.py --check
+      - name: 外部リンク
+        uses: lycheeverse/lychee-action@v2
+        with:
+          output: lychee.md
+          format: markdown
+          args: >-
+            --no-progress --max-retries 3 --accept 200,206,429
+            --exclude '^https://cloud\.oracle\.com/'
+            --exclude '^https://claude\.ai/'
+            --exclude 'localhost|example\.com'
+            --exclude '^https://livelabs\.oracle\.com/'
+            --exclude '^https://blogs\.oracle\.com/'
+            README.md design course
+          fail: true
+      - name: 切れていた外部リンクを注記に出す
+        if: failure()
+        run: grep -E '^\* \[' lychee.md | sed 's/^/::error::/' || true
+
+  pdf:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # 手動実行で commit を選んだときだけ、PDF をコミットする
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 書体（Noto Sans／Serif CJK JP）
+        run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
+      - name: Python パッケージ
+        run: pip install markdown playwright
+      - name: B5 判 PDF を組む（版面の検査に失敗したら止まる）
+        run: python tools/publish.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: learn-oracle-graph-ja
+          path: book/learn-oracle-graph-ja.pdf
+      - name: PDF をコミットする（手動実行で commit を選んだときだけ）
+        if: github.event_name == 'workflow_dispatch' && inputs.commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add book/learn-oracle-graph-ja.pdf
+          git commit -m "B5 判の PDF を組み直す" || exit 0
+          git push

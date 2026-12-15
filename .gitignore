@@ -1,0 +1,9 @@
+/tmp/
+.build/
+raw/
+__pycache__/
+.lab/
+.env
+*.pem
+*.p12
+Wallet_*.zip

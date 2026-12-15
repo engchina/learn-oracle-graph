@@ -1,0 +1,57 @@
+@page { size: 182mm 257mm; margin: 0; }
+* {box-sizing:border-box}
+body {margin:0;color:#1d2a33;font:10pt/1.7 "Noto Serif CJK JP",serif;font-feature-settings:"palt"}
+.sheet {width:182mm;height:257mm;padding:14mm 17mm 16mm;position:relative;break-after:page;overflow:hidden}
+.sheet:last-child {break-after:auto}
+.running,footer,.eyebrow,h1,h2,h3,.toc a,th,td,table {font-family:"Noto Sans CJK JP",sans-serif}
+.running {border-bottom:.3mm solid #8a3b2f;padding-bottom:2mm;margin-bottom:6mm;color:#7a3a2c;font-size:8pt;letter-spacing:.06em}
+footer {position:absolute;bottom:7mm;left:17mm;right:17mm;display:flex;justify-content:space-between;color:#5a646b;font-size:8pt}
+.eyebrow {color:#9a3f2e;font-size:9.5pt;letter-spacing:.12em}
+h1 {font-size:20pt;letter-spacing:-.02em;line-height:1.4;margin:2mm 0 4mm}
+h2 {font-size:13.5pt;margin:5mm 0 2mm;line-height:1.45;border-bottom:.25mm solid #d9c9c3;padding-bottom:1mm}
+h3 {font-size:11pt;margin:3.5mm 0 1.5mm}
+p {margin:2.2mm 0;line-break:strict}
+ul,ol {padding-left:1.6em;margin:2mm 0}
+li {margin:1.2mm 0}
+pre {margin:2.5mm 0;padding:2.6mm 3.2mm;border-left:1mm solid #9a3f2e;background:#f6f2f0;white-space:pre-wrap;overflow-wrap:anywhere;font:8.6pt/1.5 "DejaVu Sans Mono","Noto Sans Mono CJK JP",monospace}
+code {font-family:"DejaVu Sans Mono","Noto Sans Mono CJK JP",monospace;font-size:.92em;overflow-wrap:anywhere}
+pre code {font:inherit}
+table {border-collapse:collapse;margin:2.5mm 0;font-size:8.2pt;line-height:1.45;max-width:100%}
+th,td {border:.2mm solid #c8bcb7;padding:.9mm 2mm;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th {background:#efe6e2;font-weight:700}
+img {display:block;max-width:100%;max-height:118mm;width:auto;height:auto;margin:0 auto;border:.2mm solid #cfc6c2}
+p:has(img) {margin:4mm 0 1mm}
+p:has(>em:only-child) {margin:0 0 3.5mm;font:8pt/1.5 "Noto Sans CJK JP",sans-serif;color:#4c5a60;text-align:center}
+em {font-style:normal}
+strong {font-family:"Noto Sans CJK JP",sans-serif}
+a {color:inherit}
+blockquote {margin:3mm 0;padding:1mm 4mm;border-left:1mm solid #c9a24a;background:#faf6ea}
+.cover {background:#5b231a;color:#fff;padding-top:42mm!important}
+.cover h1 {font-size:40pt;line-height:1.32;margin:10mm 0}
+.cover .rule {width:32mm;border-top:1.2mm solid #e0b866;margin:10mm 0}
+.cover p {font-size:14pt}
+.cover .imprint {position:absolute;bottom:22mm;font:11pt/1.7 "Noto Sans CJK JP",sans-serif}
+.toc a {text-decoration:none;display:grid;grid-template-columns:13mm 1fr 9mm;border-bottom:.2mm solid #d9c9c3;padding:3.2mm 0;font-size:10.5pt;line-height:1.5}
+.toc b,.toc small {color:#8a3b2f}
+.toc small {text-align:right}
+main {display:flow-root}
+/* learn-private-agent-factory: Oracle の赤に寄せた配色 */
+.running {border-bottom-color:#C74634;color:#9e3724}
+.eyebrow {color:#C74634}
+h2 {border-bottom-color:#ecd3cc}
+pre {border-left-color:#C74634;background:#f7f3f1}
+th {background:#f3e6e2}
+th,td {border-color:#d8c6c0}
+.running,.toc b,.toc small {color:#9e3724}
+.toc a {border-bottom-color:#ecd3cc}
+.toc h2 {font-size:11.5pt;margin:5mm 0 1mm}
+.toc a {padding:2.2mm 0;font-size:10pt}
+.cover {background:#312d2a}
+.cover .rule {border-top-color:#C74634}
+hr {border:0;border-top:.2mm solid #ecd3cc;margin:4mm 0}
+blockquote {border-left-color:#C74634;background:#faf3f1}
+blockquote p {margin:1.2mm 0}
+.running,footer,.eyebrow,h1,h2,h3,.toc a,th,td,table,strong {font-family:"Noto Sans CJK JP",sans-serif}
+.part {padding-top:70mm!important}
+.part h1 {font-size:26pt;margin:4mm 0 8mm}
+.part p {font:10.5pt/1.9 "Noto Sans CJK JP",sans-serif;color:#3a4650;max-width:120mm}
