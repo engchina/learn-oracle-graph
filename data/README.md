@@ -6,6 +6,7 @@
 
 ```
 python data/generate.py
+python data/make_rdf.py
 ```
 
 標準ライブラリだけを使い、乱数の種を固定しているので、何度実行しても同じファイルができます。埋め込んだ正解は `answers.json` に書き出します（設計は `design/02-シナリオとデータ.md`）。
@@ -24,6 +25,8 @@ python data/generate.py
 | `INVESTIGATION_CASES.csv` | 5 | 調査案件 |
 | `CASE_NOTES.csv` | 11 | 調査メモ（日本語の文章） |
 | `answers.json` | - | 埋め込んだ正解 |
+| `rdf/aml-ontology.nt` | 42 | AML オントロジー（N-Triples、`@ja` のラベル付き）。第19章 |
+| `rdf/bank-customers.nt` | 5,718 | 国・顧客・口座のトリプル（N-Triples）。第19章 |
 
 ## 出典とライセンス
 
@@ -32,3 +35,5 @@ python data/generate.py
 改変した点：口座名義を架空のカナの名前に、金額と残高を100倍して円に、摘要（公式ではすべて `transfer`）を日本語にしました。表名・列名・行数・送金の辺（どの口座からどの口座へ）は公式と同じです。高額の輪（3口座・4口座・5口座の輪を一つずつ）だけ、送金の金額を書き換えています。
 
 補うデータの表（`COUNTRIES` から `CASE_NOTES` まで）は、同じリポジトリの `shared/demos/financial-crime-investigation-agent`（UPL）の表の構造にならって、本書のために作りました。口座の表は公式の bank graph に合わせて `BANK_ACCOUNTS` を使います。
+
+`rdf/aml-ontology.nt` は、同じリポジトリの `shared/demos/financial-crime-investigation-agent/scripts/04_create_rdf_graph.sql`（UPL）にある AML オントロジーから、顧客・口座・国に関わるクラスと規則を取り出し、`rdfs:label` に日本語のラベルを足したものです。口座の名義人の性質 `ownedByBusinessCustomer`（法人の名義）は本書で足しました。`rdf/bank-customers.nt` は `make_rdf.py` が CSV から作ります。
