@@ -42,7 +42,7 @@
 
 ## 下一步（按顺序）
 
-1. ~~定章立て~~（2026-12-15 完成）：tom 选了标准 24 章，又要求加 graph vector search，最终全6部25章。第6部是 Select AI、ベクトル検索とグラフ、`DBMS_AI_GRAPHRAG`、AI エージェント。骨架已用 `make_skeleton.py` 生成到 `course/`。
+1. ~~定章立て~~（2026-12-15 完成）：tom 选了标准 24 章，又要求加 graph vector search，之后又加了第4部的 DeepWalk 图嵌入，最终全6部26章。第6部是 Select AI、ベクトル検索とグラフ、`DBMS_AI_GRAPHRAG`、AI エージェント。骨架已用 `make_skeleton.py` 生成到 `course/`。
 2. 定生成数据的细节（顾客数、埋入的环路的数量和大小、制裁国），写 `data/generate.py`，把正解补进 `design/02-シナリオとデータ.md` 的「埋め込む正解」。数据里要放官方的 `LICENSE.txt` 和出处。
 3. 在实机上确认 `design/03-環境と前提.md` 的「実機で確かめること」：
    - 工作负载类型是否支持 Graph Studio。
