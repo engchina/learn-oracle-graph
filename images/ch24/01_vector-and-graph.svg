@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif" font-size="17" fill="#222">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="560" fill="#fff"/>
+
+  <!-- 左：ベクトル -->
+  <text x="30" y="40" font-weight="bold">① ベクトル検索：意味の近さ</text>
+  <rect x="30" y="56" width="520" height="380" rx="8" fill="#f6f8fb" stroke="#9aa8bb" stroke-width="1.5"/>
+  <!-- 問い -->
+  <circle cx="200" cy="170" r="11" fill="#c0392b"/>
+  <text x="140" y="140" font-size="15" fill="#c0392b">問い「ギフトカードや…換金」</text>
+  <circle cx="200" cy="170" r="95" fill="none" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <g font-size="15">
+    <circle cx="245" cy="205" r="8" fill="#3b6ea5"/><text x="258" y="210">ギフトカード代金 0.373</text>
+    <circle cx="140" cy="230" r="8" fill="#3b6ea5"/><text x="44" y="290">プリペイドカードの買取 0.443</text>
+    <circle cx="330" cy="120" r="8" fill="#8aa6c8"/><text x="345" y="125">旅行代金 0.554</text>
+    <circle cx="380" cy="300" r="8" fill="#8aa6c8"/><text x="330" y="328">電子マネーのチャージ代行 0.614</text>
+    <circle cx="110" cy="360" r="8" fill="#ccd6e3"/><text x="60" y="390">家賃 0.737</text>
+    <circle cx="460" cy="390" r="8" fill="#ccd6e3"/><text x="400" y="420">光熱費の精算 0.774</text>
+  </g>
+  <text x="30" y="470" font-size="16">摘要の文の意味を 1536 次元のベクトルにし、</text>
+  <text x="30" y="494" font-size="16">問いとの距離（COSINE）が小さい送金を探す。</text>
+  <text x="30" y="518" font-size="16">言葉が違っても似た意味の送金が見つかる。</text>
+
+  <!-- 矢印 -->
+  <path d="M560,246 L640,246" stroke="#555" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <text x="568" y="232" font-size="15">送金先</text>
+
+  <!-- 右：グラフ -->
+  <text x="650" y="40" font-weight="bold">② グラフ：つながり</text>
+  <rect x="650" y="56" width="520" height="380" rx="8" fill="#fbf7f0" stroke="#c9a46a" stroke-width="1.5"/>
+  <g stroke-width="2">
+    <rect x="860" y="80"  width="240" height="46" rx="6" fill="#fff" stroke="#3b6ea5"/>
+    <rect x="860" y="180" width="240" height="46" rx="6" fill="#fff" stroke="#3b6ea5"/>
+    <rect x="860" y="280" width="240" height="46" rx="23" fill="#eef7ee" stroke="#4d8a4d"/>
+    <rect x="860" y="372" width="240" height="46" rx="23" fill="#fde2e0" stroke="#c0392b"/>
+  </g>
+  <g font-size="16">
+    <text x="876" y="109">口座 387（ギフトの入金）</text>
+    <text x="876" y="209">口座 162</text>
+    <text x="876" y="309">顧客 ニシムラ ダイキ</text>
+    <text x="876" y="401">国 架空の高リスク国</text>
+  </g>
+  <g stroke="#555" stroke-width="2" fill="none">
+    <path d="M980,180 L980,130" marker-end="url(#a)"/>
+    <path d="M980,280 L980,230" marker-end="url(#a)"/>
+    <path d="M980,326 L980,368" marker-end="url(#a)"/>
+  </g>
+  <g font-size="15" fill="#555">
+    <text x="992" y="160">TRANSFER（送金）</text>
+    <text x="992" y="260">OWNS（所有）</text>
+    <text x="992" y="352">RESIDES_IN（居住）</text>
+  </g>
+  <path d="M820,100 L820,395" stroke="#c98a3a" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <text x="745" y="250" font-size="15" fill="#a06a20">たどる順</text>
+  <text x="660" y="470" font-size="16">ベクトル検索で見つけた送金の口座を起点に、</text>
+  <text x="660" y="494" font-size="16">GRAPH_TABLE で送金元 → 名義人 → 居住国をたどる。</text>
+  <text x="660" y="518" font-size="16">意味では分からない「誰が、どこから」が分かる。</text>
+</svg>
