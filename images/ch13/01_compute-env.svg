@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif" font-size="20" fill="#222">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="560" fill="#fff"/>
+
+  <!-- ノートブック -->
+  <rect x="420" y="20" width="360" height="70" rx="10" fill="#fdf3e7" stroke="#c98a3a" stroke-width="2"/>
+  <text x="600" y="52" text-anchor="middle" font-weight="bold">ノートブック</text>
+  <text x="600" y="77" text-anchor="middle" font-size="17">段落：%sql、%python-pgx、%pgql-pgx、%md</text>
+
+  <!-- 計算環境 -->
+  <rect x="640" y="140" width="540" height="400" rx="12" fill="#eef4fb" stroke="#3a6ea5" stroke-width="2"/>
+  <text x="910" y="172" text-anchor="middle" font-weight="bold">Graph Studio の計算環境（割当て可能 30 GB）</text>
+  <rect x="665" y="195" width="490" height="120" rx="8" fill="#fff" stroke="#3a6ea5"/>
+  <text x="910" y="223" text-anchor="middle" font-weight="bold">インタプリタ</text>
+  <text x="910" y="252" text-anchor="middle" font-size="17">PGX 12%・Python 17%・Database 12%</text>
+  <text x="910" y="278" text-anchor="middle" font-size="17">Conda 17%・Markdown 2%</text>
+  <rect x="665" y="340" width="490" height="180" rx="8" fill="#fff" stroke="#3a6ea5"/>
+  <text x="910" y="368" text-anchor="middle" font-weight="bold">Graph サーバー（PGX）12 GB（40%）</text>
+  <rect x="725" y="390" width="370" height="110" rx="8" fill="#e3f1e3" stroke="#3d8b3d" stroke-width="2"/>
+  <text x="910" y="425" text-anchor="middle" font-weight="bold">メモリー上の BANK_GRAPH</text>
+  <text x="910" y="455" text-anchor="middle" font-size="17">頂点 1,000・辺 5,001</text>
+  <text x="910" y="482" text-anchor="middle" font-size="17">アルゴリズムはここで動く</text>
+
+  <!-- ADB -->
+  <rect x="20" y="140" width="520" height="400" rx="12" fill="#f4f4f4" stroke="#666" stroke-width="2"/>
+  <text x="280" y="172" text-anchor="middle" font-weight="bold">Autonomous AI Database（スキーマ KOMOREBI）</text>
+  <rect x="45" y="200" width="210" height="60" rx="6" fill="#fff" stroke="#666"/>
+  <text x="150" y="237" text-anchor="middle">BANK_ACCOUNTS</text>
+  <rect x="305" y="200" width="210" height="60" rx="6" fill="#fff" stroke="#666"/>
+  <text x="410" y="237" text-anchor="middle">BANK_TRANSFERS</text>
+  <rect x="95" y="330" width="370" height="90" rx="8" fill="#fff" stroke="#666" stroke-width="2"/>
+  <text x="280" y="365" text-anchor="middle" font-weight="bold">SQL プロパティ・グラフ BANK_GRAPH</text>
+  <text x="280" y="395" text-anchor="middle" font-size="17">表の上の定義（データは表にある）</text>
+  <line x1="150" y1="262" x2="230" y2="326" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="410" y1="262" x2="330" y2="326" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <text x="280" y="470" text-anchor="middle" font-size="17">%sql の照会（第6〜12章）は</text>
+  <text x="280" y="496" text-anchor="middle" font-size="17">ここで動く</text>
+
+  <!-- 矢印 -->
+  <line x1="600" y1="92" x2="760" y2="190" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="680" y1="318" x2="470" y2="375" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <text x="560" y="315" text-anchor="middle" font-size="16">%sql</text>
+  <line x1="910" y1="318" x2="910" y2="336" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <text x="925" y="333" font-size="16">%python-pgx・%pgql-pgx</text>
+  <path d="M467,420 C560,470 640,470 720,450" fill="none" stroke="#3d8b3d" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#a)"/>
+  <text x="590" y="508" text-anchor="middle" font-size="17" fill="#2c6b2c" font-weight="bold">メモリーに</text>
+  <text x="590" y="531" text-anchor="middle" font-size="17" fill="#2c6b2c" font-weight="bold">ロード</text>
+</svg>
