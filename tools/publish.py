@@ -71,7 +71,7 @@ def manuscript():
     sheets = ['<section class="sheet cover"><span>Oracle Graph（Autonomous AI Database）　／　日本語ハンズオン</span>'
               '<div class="rule"></div><h1>手を動かして学ぶ<br>Oracle Graph</h1>'
               '<p>こもれび銀行の不正送金を、SQL/PGQ・Graph Studio・RDF でたどる</p>'
-              f'<div class="imprint">no.1-production-ready-suite の Autonomous AI Database で　全 {len(chapters)} 章＋付録<br>'
+              f'<div class="imprint">no.1-production-ready-suite の Autonomous AI Database で　全 {len(chapters)} 章{'＋付録' if appendices else ''}<br>'
               '実機の画面と SQL・コードで確かめる</div></section>']
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     for name in FRONT:
@@ -86,7 +86,8 @@ def manuscript():
             toc += (f'<a href="#ch{i+1}"><b>{i+1:02}</b><span>{html.escape(titles[i])}</span>'
                     '<small></small></a>')
         start += count
-    toc += '<h2>付録</h2>'
+    if appendices:
+        toc += '<h2>付録</h2>'
     for path in appendices:
         key = path.stem[0].upper()
         toc += (f'<a href="#app{key}"><b>{key}</b><span>{html.escape(title_of(path))}</span>'
