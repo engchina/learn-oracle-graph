@@ -2,13 +2,13 @@
   "ch22/02_view-new.png": {
     "boxes": [
       {"box": [17, 229, 513, 290], "badge": "right"},
-      {"box": [35, 952, 1400, 996], "badge": "right"}
+      {"box": [36, 1046, 1300, 1098], "badge": "right"}
     ]
   },
   "ch22/03_inferred-new.png": {
     "boxes": [
-      {"box": [35, 900, 1400, 945], "badge": "right"},
-      {"box": [22, 978, 250, 1008], "badge": "right"}
+      {"box": [36, 990, 1400, 1042], "badge": "right"},
+      {"box": [24, 1078, 272, 1108], "badge": "right"}
     ]
   }
 }
