@@ -1,0 +1,46 @@
+{
+  "ch16/01_path-shortest.png": {
+    "boxes": [
+      {
+        "box": [
+          30,
+          255,
+          470,
+          357
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          412,
+          498,
+          822,
+          682
+        ],
+        "badge": "right"
+      }
+    ]
+  },
+  "ch16/02_path-cheapest.png": {
+    "boxes": [
+      {
+        "box": [
+          30,
+          565,
+          600,
+          667
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          392,
+          808,
+          842,
+          987
+        ],
+        "badge": "right"
+      }
+    ]
+  }
+}
