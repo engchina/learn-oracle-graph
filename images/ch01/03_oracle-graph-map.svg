@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif" font-size="16" fill="#222">
+  <rect width="1200" height="520" fill="#fff"/>
+  <rect x="20" y="20" width="1160" height="480" rx="12" fill="#fbfbfb" stroke="#888" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="40" y="52" font-weight="bold" font-size="18">Autonomous AI Database（26ai）の中のグラフの道具（かっこの中は本書の部）</text>
+  <g stroke-width="2">
+    <rect x="40" y="76" width="360" height="200" rx="8" fill="#eef4fb" stroke="#3b6ea5"/>
+    <rect x="420" y="76" width="360" height="200" rx="8" fill="#eef7ee" stroke="#4d8a4d"/>
+    <rect x="800" y="76" width="360" height="200" rx="8" fill="#fdf3e7" stroke="#c98a3a"/>
+    <rect x="40" y="296" width="1120" height="180" rx="8" fill="#f3eefb" stroke="#7d62b0"/>
+  </g>
+  <text x="56" y="106" font-weight="bold">SQL プロパティ・グラフ（第2部）</text>
+  <text x="56" y="138" font-size="15">CREATE PROPERTY GRAPH で表をグラフに</text>
+  <text x="56" y="164" font-size="15">GRAPH_TABLE の MATCH でパターンを照会</text>
+  <text x="56" y="190" font-size="15">SQL/PGQ（SQL 標準のグラフの照会）</text>
+  <text x="56" y="232" font-size="14" fill="#555">BANK_GRAPH、BANK_INVESTIGATION_GRAPH</text>
+
+  <text x="436" y="106" font-weight="bold">Graph Studio（第3部・第4部）</text>
+  <text x="436" y="138" font-size="15">モデラー：画面でグラフを作る</text>
+  <text x="436" y="164" font-size="15">ノートブック：照会して図に描く</text>
+  <text x="436" y="190" font-size="15">計算環境（PGX）：グラフをメモリーに</text>
+  <text x="436" y="216" font-size="15">読み込み、PageRank などを動かす</text>
+  <text x="436" y="252" font-size="14" fill="#555">ACCOUNT_DEVICE_GRAPH、ノートブック</text>
+
+  <text x="816" y="106" font-weight="bold">RDF グラフ（第5部）</text>
+  <text x="816" y="138" font-size="15">トリプルを入れる RDF グラフ</text>
+  <text x="816" y="164" font-size="15">SPARQL で照会する</text>
+  <text x="816" y="190" font-size="15">OWL 2 RL の規則で推論する</text>
+  <text x="816" y="216" font-size="15">表を RDF として見る（RDF ビュー）</text>
+  <text x="816" y="252" font-size="14" fill="#555">BANK_RISK_KG</text>
+
+  <text x="56" y="326" font-weight="bold">生成 AI とつなぐ（第6部）</text>
+  <text x="56" y="360" font-size="15">Select AI（DBMS_CLOUD_AI）：日本語の問いを SQL にする</text>
+  <text x="56" y="388" font-size="15">AI Vector Search（VECTOR 型、DBMS_VECTOR）：意味の近い文を探す</text>
+  <text x="56" y="416" font-size="15">GraphRAG（DBMS_AI_GRAPHRAG）：文章から知識グラフを作って検索する</text>
+  <text x="56" y="444" font-size="15">AI エージェント（DBMS_CLOUD_AI_AGENT）：グラフの照会を道具として渡し、手順を任せる</text>
+</svg>

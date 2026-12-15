@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif" font-size="16" fill="#222">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+  <rect width="1200" height="520" fill="#fff"/>
+  <text x="30" y="36" font-weight="bold" font-size="18">こもれび銀行（架空）の金融犯罪対策室</text>
+  <g stroke-width="2">
+    <rect x="30" y="60" width="300" height="110" rx="10" fill="#eef4fb" stroke="#3b6ea5"/>
+    <rect x="30" y="200" width="300" height="110" rx="10" fill="#fdf3e7" stroke="#c98a3a"/>
+    <rect x="30" y="340" width="300" height="140" rx="10" fill="#eef7ee" stroke="#4d8a4d"/>
+  </g>
+  <text x="46" y="90" font-weight="bold">室長</text>
+  <text x="46" y="118" font-size="15">金融犯罪対策室の室長。</text>
+  <text x="46" y="142" font-size="15">部ごとに調査の依頼を渡す</text>
+  <text x="46" y="230" font-weight="bold">あなた（データ担当）</text>
+  <text x="46" y="258" font-size="15">SQL の SELECT と JOIN は読める。</text>
+  <text x="46" y="282" font-size="15">グラフは初めて</text>
+  <text x="46" y="370" font-weight="bold">調査員</text>
+  <text x="46" y="398" font-size="15">疑わしい取引の調査メモを書く。</text>
+  <text x="46" y="422" font-size="15">第6部で、日本語でグラフに</text>
+  <text x="46" y="446" font-size="15">質問する利用者になる</text>
+  <path d="M180,172 L180,196" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M332,255 L372,255" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+
+  <g stroke="#888" stroke-width="1.2">
+    <rect x="380" y="60" width="790" height="44" fill="#eef4fb"/>
+    <rect x="380" y="104" width="790" height="62" fill="#fff"/><rect x="380" y="166" width="790" height="62" fill="#fff"/>
+    <rect x="380" y="228" width="790" height="62" fill="#fff"/><rect x="380" y="290" width="790" height="62" fill="#fff"/>
+    <rect x="380" y="352" width="790" height="62" fill="#fff"/><rect x="380" y="414" width="790" height="62" fill="#fff"/>
+    <line x1="460" y1="60" x2="460" y2="476"/>
+  </g>
+  <text x="394" y="88" font-weight="bold">部</text><text x="476" y="88" font-weight="bold">室長の依頼</text>
+  <g font-size="15">
+    <text x="394" y="140">第1部</text><text x="476" y="140">口座と送金の台帳を、調査用のデータベースに載せてほしい</text>
+    <text x="394" y="194">第2部</text><text x="476" y="194">この口座から 3 回以内の送金でたどれる口座と、</text><text x="476" y="216">お金が一周して戻ってくる送金の輪を洗い出してほしい</text>
+    <text x="394" y="264">第3部</text><text x="476" y="264">調査会議で見せられるように、送金のつながりを図にしてほしい</text>
+    <text x="394" y="318">第4部</text><text x="476" y="318">1,000 口座のうち、お金が集まる口座と、</text><text x="476" y="340">互いに送り合う口座のまとまりを見つけてほしい</text>
+    <text x="394" y="388">第5部</text><text x="476" y="388">規則（制裁対象国は高リスク国、など）から、高リスクの顧客を自動で判定してほしい</text>
+    <text x="394" y="442">第6部</text><text x="476" y="442">調査員が日本語で聞けば、グラフと調査メモから</text><text x="476" y="464">答えが返る仕組みを作ってほしい</text>
+  </g>
+</svg>

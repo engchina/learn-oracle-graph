@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" font-family="'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif" font-size="16" fill="#222">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+  <rect width="1200" height="470" fill="#fff"/>
+  <text x="30" y="36" font-weight="bold" font-size="18">同じ事実「ニシムラ ダイキは架空の高リスク国に住む」を 2 つの形で書く</text>
+  <rect x="30" y="60" width="550" height="390" rx="10" fill="#f6f8fb" stroke="#9aa8bb" stroke-width="1.5"/>
+  <text x="46" y="90" font-weight="bold">プロパティ・グラフ（第2〜4部、第6部）</text>
+  <rect x="44" y="130" width="236" height="120" rx="12" fill="#fbf7f0" stroke="#c9a46a" stroke-width="2"/>
+  <text x="58" y="158" font-weight="bold">頂点（CUSTOMER）</text>
+  <text x="58" y="186" font-size="14">CUSTOMER_ID: C0296</text>
+  <text x="58" y="210" font-size="14">FULL_NAME: ニシムラ ダイキ</text>
+  <text x="58" y="234" font-size="14">RISK_SCORE: …</text>
+  <rect x="340" y="130" width="226" height="120" rx="12" fill="#f3eefb" stroke="#7d62b0" stroke-width="2"/>
+  <text x="352" y="158" font-weight="bold">頂点（COUNTRY）</text>
+  <text x="352" y="186" font-size="14">COUNTRY_CODE: XY</text>
+  <text x="352" y="210" font-size="14">COUNTRY_NAME: 架空の高リスク国</text>
+  <text x="352" y="234" font-size="14">RISK_CLASS: ELEVATED</text>
+  <path d="M282,190 L336,190" stroke="#555" stroke-width="2.2" marker-end="url(#a)"/>
+  <text x="309" y="178" text-anchor="middle" font-size="12" font-weight="bold">RESIDES_IN</text>
+  <text x="46" y="300" font-size="15">・頂点と辺に「ラベル」（CUSTOMER、RESIDES_IN）</text>
+  <text x="46" y="326" font-size="15">・頂点と辺に「プロパティ」（名前と値の組）を持たせる</text>
+  <text x="46" y="352" font-size="15">・既存の表から作り、SQL の GRAPH_TABLE で照会する</text>
+  <text x="46" y="378" font-size="15">・道筋をたどる、まとまりを見つける、のが得意</text>
+
+  <rect x="620" y="60" width="550" height="390" rx="10" fill="#f6f8fb" stroke="#9aa8bb" stroke-width="1.5"/>
+  <text x="636" y="90" font-weight="bold">RDF グラフ（第5部）</text>
+  <text x="648" y="124" font-size="15" font-weight="bold">主語</text><text x="748" y="124" font-size="15" font-weight="bold">述語</text><text x="948" y="124" font-size="15" font-weight="bold">目的語</text>
+  <rect x="636" y="138" width="518" height="132" rx="6" fill="#fff" stroke="#ccc"/>
+  <g font-size="14">
+    <text x="648" y="164">aml:C0296</text><text x="748" y="164">rdfs:label</text><text x="948" y="164">"ニシムラ ダイキ"@ja</text>
+    <text x="648" y="192">aml:C0296</text><text x="748" y="192">aml:hasResidenceCountry</text><text x="948" y="192">aml:XY</text>
+    <text x="648" y="220">aml:XY</text><text x="748" y="220">rdf:type</text><text x="948" y="220">aml:ElevatedJurisdiction</text>
+    <text x="648" y="248">aml:XY</text><text x="748" y="248">rdfs:label</text><text x="948" y="248">"架空の高リスク国"@ja</text>
+  </g>
+  <text x="636" y="300" font-size="15">・すべてを「主語・述語・目的語」の 3 つ組（トリプル）で書く</text>
+  <text x="636" y="326" font-size="15">・名前は世界で一つの IRI（aml: は略記）</text>
+  <text x="636" y="352" font-size="15">・SPARQL で照会し、オントロジーの規則から推論できる</text>
+  <text x="636" y="378" font-size="15">・意味の定義と、規則による判定が得意</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" font-family="'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif" font-size="16" fill="#222">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+  <rect width="1200" height="460" fill="#fff"/>
+  <text x="30" y="36" font-weight="bold" font-size="18">同じ 5 件の送金を、表（左）とグラフ（右）で見る</text>
+  <g stroke="#888" stroke-width="1.2">
+    <rect x="30" y="60" width="500" height="46" fill="#eef4fb"/>
+    <rect x="30" y="106" width="500" height="46" fill="#fff"/><rect x="30" y="152" width="500" height="46" fill="#fff"/>
+    <rect x="30" y="198" width="500" height="46" fill="#fff"/><rect x="30" y="244" width="500" height="46" fill="#fff"/>
+    <rect x="30" y="290" width="500" height="46" fill="#fff"/>
+    <line x1="140" y1="60" x2="140" y2="336"/><line x1="260" y1="60" x2="260" y2="336"/><line x1="380" y1="60" x2="380" y2="336"/>
+  </g>
+  <g font-size="16">
+    <text x="46" y="90" font-weight="bold">TXN_ID</text><text x="156" y="90" font-weight="bold">送金元</text><text x="276" y="90" font-weight="bold">送金先</text><text x="396" y="90" font-weight="bold">金額（円）</text>
+    <text x="46" y="136">233</text><text x="156" y="136">218</text><text x="276" y="136">312</text><text x="396" y="136">3,000,000</text>
+    <text x="46" y="182">400</text><text x="156" y="182">251</text><text x="276" y="182">387</text><text x="396" y="182">254,300</text>
+    <text x="46" y="228">1923</text><text x="156" y="228">666</text><text x="276" y="228">218</text><text x="396" y="228">2,920,000</text>
+    <text x="46" y="274">2965</text><text x="156" y="274">312</text><text x="276" y="274">666</text><text x="396" y="274">2,960,000</text>
+    <text x="46" y="320">3339</text><text x="156" y="320">387</text><text x="276" y="320">188</text><text x="396" y="320">847,500</text>
+  </g>
+  <text x="30" y="380" font-size="15">表では、送金を 1 行ずつ読む。218 → 312 → 666 → 218 と</text>
+  <text x="30" y="404" font-size="15">一周していることは、行をまたいで送金先と送金元を</text>
+  <text x="30" y="428" font-size="15">突き合わせないと分からない。</text>
+
+  <g>
+    <circle cx="700" cy="120" r="32" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="700" y="126" text-anchor="middle" font-weight="bold">218</text>
+    <circle cx="840" cy="300" r="32" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="840" y="306" text-anchor="middle" font-weight="bold">312</text>
+    <circle cx="620" cy="300" r="32" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="620" y="306" text-anchor="middle" font-weight="bold">666</text>
+    <circle cx="960" cy="120" r="32" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="960" y="126" text-anchor="middle" font-weight="bold">251</text>
+    <circle cx="1060" cy="220" r="32" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="1060" y="226" text-anchor="middle" font-weight="bold">387</text>
+    <circle cx="1060" cy="360" r="32" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="1060" y="366" text-anchor="middle" font-weight="bold">188</text>
+  </g>
+  <g stroke="#c0392b" stroke-width="2.5" fill="none">
+    <path d="M719,147 L819,272" marker-end="url(#a)"/>
+    <path d="M806,300 L656,300" marker-end="url(#a)"/>
+    <path d="M637,272 L683,148" marker-end="url(#a)"/>
+    <path d="M984,142 L1036,196" marker-end="url(#a)"/>
+    <path d="M1060,254 L1060,324" marker-end="url(#a)"/>
+  </g>
+  <g font-size="14" fill="#7a2a20">
+    <text x="790" y="200">233</text><text x="715" y="324">2965</text><text x="610" y="200">1923</text>
+    <text x="1020" y="160">400</text><text x="1072" y="294">3339</text>
+  </g>
+  <text x="600" y="420" font-size="15">グラフでは、口座を点（頂点）、送金を矢印（辺）で描く。</text>
+  <text x="600" y="444" font-size="15">左の 3 口座の輪と、251 → 387 → 188 の流れが一目で分かる。</text>
+</svg>
