@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif" font-size="17" fill="#222">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="520" fill="#fff"/>
+
+  <!-- 表 CUSTOMERS -->
+  <text x="30" y="40" font-weight="bold">表 CUSTOMERS（1 行）</text>
+  <g stroke="#888" stroke-width="1.5" fill="#fff">
+    <rect x="30" y="56" width="400" height="40" fill="#eef4fb"/>
+    <rect x="30" y="96" width="400" height="40"/>
+    <rect x="30" y="136" width="400" height="40"/>
+    <rect x="30" y="176" width="400" height="40"/>
+    <rect x="30" y="216" width="400" height="40"/>
+    <line x1="200" y1="56" x2="200" y2="256"/>
+  </g>
+  <g font-size="16">
+    <text x="42" y="82" font-weight="bold">列</text><text x="212" y="82" font-weight="bold">値</text>
+    <text x="42" y="122">CUSTOMER_ID</text><text x="212" y="122">C0296</text>
+    <text x="42" y="162">FULL_NAME</text><text x="212" y="162">ニシムラ ダイキ</text>
+    <text x="42" y="202">CUSTOMER_TYPE</text><text x="212" y="202">PERSON</text>
+    <text x="42" y="242">COUNTRY_CODE</text><text x="212" y="242">XY</text>
+  </g>
+
+  <!-- トリプル -->
+  <text x="560" y="40" font-weight="bold">RDF のトリプル（3 つ）</text>
+  <g stroke-width="2">
+    <rect x="560" y="96"  width="620" height="40" rx="6" fill="#fdf3e7" stroke="#c98a3a"/>
+    <rect x="560" y="156" width="620" height="40" rx="6" fill="#fdf3e7" stroke="#c98a3a"/>
+    <rect x="560" y="216" width="620" height="40" rx="6" fill="#fdf3e7" stroke="#c98a3a"/>
+  </g>
+  <g font-size="16">
+    <text x="574" y="122">aml:C0296  rdf:type  aml:Customer .</text>
+    <text x="574" y="182">aml:C0296  rdfs:label  "ニシムラ ダイキ"@ja .</text>
+    <text x="574" y="242">aml:C0296  aml:hasResidenceCountry  aml:XY .</text>
+  </g>
+
+  <!-- 対応の矢印 -->
+  <g stroke="#555" stroke-width="2" fill="none">
+    <path d="M430,116 C490,116 500,116 556,116" marker-end="url(#a)"/>
+    <path d="M430,196 C495,196 500,128 556,124" marker-end="url(#a)"/>
+    <path d="M430,156 C490,156 500,176 556,176" marker-end="url(#a)"/>
+    <path d="M430,236 C490,236 500,236 556,236" marker-end="url(#a)"/>
+  </g>
+
+  <!-- 規則の説明 -->
+  <g font-size="16">
+    <text x="30" y="310" font-weight="bold">対応の決まり（R2RML のマッピング）</text>
+    <text x="30" y="345">・主語：CUSTOMER_ID から IRI を作る　http://example.com/aml#{CUSTOMER_ID}</text>
+    <text x="30" y="375">・rdf:type：CUSTOMER_TYPE が BUSINESS なら aml:BusinessCustomer、それ以外は aml:Customer</text>
+    <text x="30" y="405">・rdfs:label：FULL_NAME の値に、言語の印 @ja を付ける</text>
+    <text x="30" y="435">・aml:hasResidenceCountry：COUNTRY_CODE から国の IRI を作る　http://example.com/aml#{COUNTRY_CODE}</text>
+    <text x="30" y="475" fill="#555">IRI は第19章の bank-customers.nt と同じなので、AML オントロジーの規則（第21章）がそのまま当てはまる。</text>
+    <text x="30" y="502" fill="#555">RISK_SCORE の列は写さない。</text>
+  </g>
+</svg>
