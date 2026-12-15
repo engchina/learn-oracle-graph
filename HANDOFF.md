@@ -9,7 +9,6 @@
   - `design/00〜07`：设计。
   - `tools/`：从 PAF 书拷来改好的工具，包括 publish、check、make_skeleton、fill_results、annotate、chapters。
   - `book/print.css`、`.github/workflows/book.yml`、`CLAUDE.md`、`README.md`（写着执笔中）。
-  - `course/.gitkeep`：lychee 需要这个目录存在，等有了章节文件就可以删。
 - CI（check、pdf）通过。还没有章节、数据和图。
 
 ## tom 已经定下的事（2026-12-15 的提问里）
@@ -43,7 +42,7 @@
 
 ## 下一步（按顺序）
 
-1. 和 tom 一起定章立て。在 `design/01-章立て.md` 里写各部的章、Step 表和图的种类（G/A/O/D/T），再用 `python tools/make_skeleton.py` 生成骨架。
+1. ~~定章立て~~（2026-12-15 完成）：tom 选了标准 24 章，又要求加 graph vector search，最终全6部25章。第6部是 Select AI、ベクトル検索とグラフ、`DBMS_AI_GRAPHRAG`、AI エージェント。骨架已用 `make_skeleton.py` 生成到 `course/`。
 2. 定生成数据的细节（顾客数、埋入的环路的数量和大小、制裁国），写 `data/generate.py`，把正解补进 `design/02-シナリオとデータ.md` 的「埋め込む正解」。数据里要放官方的 `LICENSE.txt` 和出处。
 3. 在实机上确认 `design/03-環境と前提.md` 的「実機で確かめること」：
    - 工作负载类型是否支持 Graph Studio。
