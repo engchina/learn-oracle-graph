@@ -1,0 +1,33 @@
+{
+  "ch02/07_graph-studio-home.png": {
+    "boxes": [
+      {
+        "box": [
+          1424,
+          8,
+          1566,
+          46
+        ],
+        "badge": "bottom"
+      },
+      {
+        "box": [
+          6,
+          8,
+          46,
+          46
+        ],
+        "badge": "bottom"
+      },
+      {
+        "box": [
+          18,
+          165,
+          540,
+          490
+        ],
+        "badge": "bottom"
+      }
+    ]
+  }
+}
