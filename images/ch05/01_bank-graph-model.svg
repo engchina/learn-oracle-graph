@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" font-family="'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif" font-size="16" fill="#222">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+  </defs>
+  <rect width="1200" height="500" fill="#fff"/>
+  <text x="30" y="36" font-weight="bold" font-size="18">表（左）とグラフ（右）の対応</text>
+
+  <!-- tables -->
+  <rect x="30" y="60" width="440" height="150" rx="6" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/>
+  <text x="46" y="88" font-weight="bold">BANK_ACCOUNTS（口座）</text>
+  <text x="46" y="118" font-size="15">ID（主キー）　NAME　BALANCE</text>
+  <text x="46" y="148" font-size="15" fill="#555">171　フクダ トモコ　…</text>
+  <text x="46" y="174" font-size="15" fill="#555">831　ニシムラ レイ　…</text>
+
+  <rect x="30" y="250" width="440" height="200" rx="6" fill="#fbf7f0" stroke="#c9a46a" stroke-width="2"/>
+  <text x="46" y="278" font-weight="bold">BANK_TRANSFERS（送金）</text>
+  <text x="46" y="308" font-size="15">TXN_ID（主キー）</text>
+  <text x="46" y="334" font-size="15">SRC_ACCT_ID → BANK_ACCOUNTS.ID（送金元）</text>
+  <text x="46" y="360" font-size="15">DST_ACCT_ID → BANK_ACCOUNTS.ID（送金先）</text>
+  <text x="46" y="386" font-size="15">AMOUNT　DESCRIPTION</text>
+  <text x="46" y="420" font-size="15" fill="#555">1　171 → 831　894800　仕送り</text>
+
+  <!-- arrows -->
+  <path d="M480,135 L640,170" stroke="#555" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+  <text x="520" y="132" font-size="15">行 → 頂点</text>
+  <path d="M480,350 L640,320" stroke="#555" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+  <text x="520" y="372" font-size="15">行 → 辺</text>
+
+  <!-- graph -->
+  <circle cx="760" cy="230" r="62" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/>
+  <text x="760" y="222" text-anchor="middle" font-weight="bold">ACCOUNT</text>
+  <text x="760" y="248" text-anchor="middle" font-size="15">171</text>
+  <circle cx="1060" cy="230" r="62" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/>
+  <text x="1060" y="222" text-anchor="middle" font-weight="bold">ACCOUNT</text>
+  <text x="1060" y="248" text-anchor="middle" font-size="15">831</text>
+  <path d="M824,230 L994,230" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#r)"/>
+  <text x="909" y="214" text-anchor="middle" font-weight="bold" fill="#7a2a20">TRANSFER</text>
+  <text x="909" y="258" text-anchor="middle" font-size="15" fill="#7a2a20">TXN_ID 1、894800</text>
+
+  <text x="660" y="340" font-size="15">頂点のキー：ID　プロパティ：ID、NAME、BALANCE</text>
+  <text x="660" y="368" font-size="15">辺のキー：TXN_ID　プロパティ：TXN_ID、AMOUNT、DESCRIPTION</text>
+  <text x="660" y="396" font-size="15">辺の向き：SOURCE KEY（SRC_ACCT_ID）から</text>
+  <text x="660" y="420" font-size="15">　　　　　DESTINATION KEY（DST_ACCT_ID）へ</text>
+</svg>
