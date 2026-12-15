@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif" font-size="16" fill="#222">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+  </defs>
+  <rect width="1200" height="520" fill="#fff"/>
+  <text x="30" y="36" font-weight="bold" font-size="18">BANK_INVESTIGATION_GRAPH の頂点と辺（かっこの中は元の表）</text>
+
+  <g stroke-width="2">
+    <rect x="60"  y="200" width="240" height="110" rx="55" fill="#fbf7f0" stroke="#c9a46a"/>
+    <rect x="480" y="200" width="240" height="110" rx="55" fill="#eef4fb" stroke="#3b6ea5"/>
+    <rect x="900" y="200" width="240" height="110" rx="55" fill="#eef7ee" stroke="#4d8a4d"/>
+    <rect x="60"  y="390" width="240" height="100" rx="50" fill="#f3eefb" stroke="#7d62b0"/>
+  </g>
+  <text x="180" y="240" text-anchor="middle" font-weight="bold" font-size="18">CUSTOMER</text>
+  <text x="180" y="266" text-anchor="middle">（CUSTOMERS）900</text>
+  <text x="180" y="290" text-anchor="middle" font-size="14">FULL_NAME、RISK_SCORE ほか</text>
+  <text x="600" y="240" text-anchor="middle" font-weight="bold" font-size="18">ACCOUNT</text>
+  <text x="600" y="266" text-anchor="middle">（BANK_ACCOUNTS）1,000</text>
+  <text x="600" y="290" text-anchor="middle" font-size="14">ID、NAME、BALANCE</text>
+  <text x="1020" y="240" text-anchor="middle" font-weight="bold" font-size="18">DEVICE</text>
+  <text x="1020" y="266" text-anchor="middle">（DEVICES）962</text>
+  <text x="1020" y="290" text-anchor="middle" font-size="14">DEVICE_ID ほか</text>
+  <text x="180" y="430" text-anchor="middle" font-weight="bold" font-size="18">COUNTRY</text>
+  <text x="180" y="456" text-anchor="middle">（COUNTRIES）9</text>
+  <text x="180" y="478" text-anchor="middle" font-size="14">COUNTRY_NAME、RISK_CLASS</text>
+
+  <g stroke="#555" stroke-width="2.2" fill="none">
+    <path d="M302,255 L476,255" marker-end="url(#a)"/>
+    <path d="M722,255 L896,255" marker-end="url(#a)"/>
+    <path d="M180,312 L180,386" marker-end="url(#a)"/>
+    <path d="M560,198 C520,90 680,90 640,194" marker-end="url(#a)"/>
+  </g>
+  <text x="389" y="244" text-anchor="middle" font-weight="bold">OWNS</text>
+  <text x="389" y="280" text-anchor="middle" font-size="14">（ACCOUNT_OWNERS）</text>
+  <text x="809" y="244" text-anchor="middle" font-weight="bold">LOGIN</text>
+  <text x="809" y="280" text-anchor="middle" font-size="14">（LOGINS）5,680</text>
+  <text x="196" y="350" font-weight="bold">RESIDES_IN</text>
+  <text x="196" y="372" font-size="14">（CUSTOMERS の国の列）</text>
+  <text x="680" y="110" font-weight="bold">TRANSFER</text>
+  <text x="680" y="132" font-size="14">（BANK_TRANSFERS）5,001</text>
+  <text x="680" y="154" font-size="14">口座 → 口座</text>
+</svg>

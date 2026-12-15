@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" font-family="'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif" font-size="16" fill="#222">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect width="1200" height="470" fill="#fff"/>
+<text x="30" y="36" font-weight="bold" font-size="18">埋め込んだ正解の送金の輪（200 万円以上の送金）と照会の結果</text>
+<text x="200" y="76" text-anchor="middle" font-weight="bold" font-size="17">3 口座の輪</text>
+<line x1="215.0" y1="136.0" x2="279.3" y2="247.3" stroke="#c0392b" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="270.1" y="184.5" text-anchor="middle" font-size="14" fill="#7a2a20">300万</text>
+<line x1="265.3" y1="275.0" x2="136.7" y2="275.0" stroke="#c0392b" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="200.0" y="306.0" text-anchor="middle" font-size="14" fill="#7a2a20">296万</text>
+<line x1="119.7" y1="249.0" x2="184.0" y2="137.7" stroke="#c0392b" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="129.9" y="184.5" text-anchor="middle" font-size="14" fill="#7a2a20">292万</text>
+<circle cx="200.0" cy="110.0" r="28" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="200.0" y="116.0" text-anchor="middle" font-weight="bold">218</text>
+<circle cx="295.3" cy="275.0" r="28" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="295.3" y="281.0" text-anchor="middle" font-weight="bold">312</text>
+<circle cx="104.7" cy="275.0" r="28" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="104.7" y="281.0" text-anchor="middle" font-weight="bold">666</text>
+<rect x="20" y="375" width="360" height="70" rx="8" fill="#eef7ee" stroke="#4d8a4d" stroke-width="2"/>
+<text x="34" y="402" font-size="14">START_ID 218、VIA 312>666</text>
+<text x="34" y="428" font-size="14">HOPS 3　正解と一致</text>
+<text x="600" y="76" text-anchor="middle" font-weight="bold" font-size="17">4 口座の輪</text>
+<line x1="621.2" y1="131.2" x2="687.4" y2="197.4" stroke="#c0392b" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="673.4" y="151.6" text-anchor="middle" font-size="14" fill="#7a2a20">400万</text>
+<line x1="688.8" y1="241.2" x2="622.6" y2="307.4" stroke="#c0392b" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="673.4" y="298.4" text-anchor="middle" font-size="14" fill="#7a2a20">396万</text>
+<line x1="578.8" y1="308.8" x2="512.6" y2="242.6" stroke="#c0392b" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="526.6" y="298.4" text-anchor="middle" font-size="14" fill="#7a2a20">392万</text>
+<line x1="511.2" y1="198.8" x2="577.4" y2="132.6" stroke="#c0392b" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="526.6" y="151.6" text-anchor="middle" font-size="14" fill="#7a2a20">388万</text>
+<circle cx="600.0" cy="110.0" r="28" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="600.0" y="116.0" text-anchor="middle" font-weight="bold">35</text>
+<circle cx="710.0" cy="220.0" r="28" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="710.0" y="226.0" text-anchor="middle" font-weight="bold">656</text>
+<circle cx="600.0" cy="330.0" r="28" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="600.0" y="336.0" text-anchor="middle" font-weight="bold">74</text>
+<circle cx="490.0" cy="220.0" r="28" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="490.0" y="226.0" text-anchor="middle" font-weight="bold">534</text>
+<rect x="420" y="375" width="360" height="70" rx="8" fill="#eef7ee" stroke="#4d8a4d" stroke-width="2"/>
+<text x="434" y="402" font-size="14">START_ID 35、VIA 656>74>534</text>
+<text x="434" y="428" font-size="14">HOPS 4　正解と一致</text>
+<text x="1000" y="76" text-anchor="middle" font-weight="bold" font-size="17">5 口座の輪</text>
+<line x1="1024.3" y1="127.6" x2="1078.7" y2="167.2" stroke="#c0392b" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="1067.6" y="132.0" text-anchor="middle" font-size="14" fill="#7a2a20">500万</text>
+<line x1="1095.3" y1="214.5" x2="1074.5" y2="278.6" stroke="#c0392b" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="1109.4" y="260.5" text-anchor="middle" font-size="14" fill="#7a2a20">496万</text>
+<line x1="1034.7" y1="309.0" x2="967.3" y2="309.0" stroke="#c0392b" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="1000.0" y="340.0" text-anchor="middle" font-size="14" fill="#7a2a20">492万</text>
+<line x1="926.1" y1="280.5" x2="905.3" y2="216.4" stroke="#c0392b" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="890.6" y="260.5" text-anchor="middle" font-size="14" fill="#7a2a20">488万</text>
+<line x1="919.7" y1="168.4" x2="974.1" y2="128.8" stroke="#c0392b" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="932.4" y="132.0" text-anchor="middle" font-size="14" fill="#7a2a20">484万</text>
+<circle cx="1000.0" cy="110.0" r="28" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="1000.0" y="116.0" text-anchor="middle" font-weight="bold">131</text>
+<circle cx="1104.6" cy="186.0" r="28" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="1104.6" y="192.0" text-anchor="middle" font-weight="bold">637</text>
+<circle cx="1064.7" cy="309.0" r="28" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="1064.7" y="315.0" text-anchor="middle" font-weight="bold">145</text>
+<circle cx="935.3" cy="309.0" r="28" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="935.3" y="315.0" text-anchor="middle" font-weight="bold">981</text>
+<circle cx="895.4" cy="186.0" r="28" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/><text x="895.4" y="192.0" text-anchor="middle" font-weight="bold">316</text>
+<rect x="820" y="375" width="360" height="70" rx="8" fill="#eef7ee" stroke="#4d8a4d" stroke-width="2"/>
+<text x="834" y="402" font-size="14">START_ID 131、VIA 637>145>981>316</text>
+<text x="834" y="428" font-size="14">HOPS 5　正解と一致</text>
+</svg>
