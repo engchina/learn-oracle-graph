@@ -188,5 +188,106 @@
         "badge": "top"
       }
     ]
+  },
+  "ch12/08_share-read.png": {
+    "boxes": [
+      {
+        "box": [
+          902,
+          882,
+          1034,
+          918
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          902,
+          578,
+          1034,
+          614
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch12/09_inv-notebooks.png": {
+    "boxes": [
+      {
+        "box": [
+          1390,
+          10,
+          1548,
+          46
+        ],
+        "badge": "bottom"
+      },
+      {
+        "box": [
+          138,
+          548,
+          812,
+          658
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch12/10_inv-notebook.png": {
+    "boxes": [
+      {
+        "box": [
+          1346,
+          238,
+          1514,
+          274
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          70,
+          476,
+          1530,
+          680
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch12/11_inv-graph-query.png": {
+    "boxes": [
+      {
+        "box": [
+          62,
+          460,
+          1236,
+          490
+        ],
+        "badge": "bottom"
+      },
+      {
+        "box": [
+          230,
+          972,
+          1532,
+          1070
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch12/12_inv-table-query.png": {
+    "boxes": [
+      {
+        "box": [
+          26,
+          986,
+          952,
+          1014
+        ],
+        "badge": "left"
+      }
+    ]
   }
 }
