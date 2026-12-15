@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" font-family="'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif" font-size="16" fill="#222">
+  <rect width="1200" height="620" fill="#fff"/>
+  <text x="30" y="40" font-size="19" font-weight="bold">こもれび銀行の調査で作ったもの（部ごと）</text>
+  <g stroke-width="2">
+    <rect x="30"  y="60"  width="560" height="160" rx="8" fill="#f6f8fb" stroke="#9aa8bb"/>
+    <rect x="610" y="60"  width="560" height="160" rx="8" fill="#eef4fb" stroke="#3b6ea5"/>
+    <rect x="30"  y="240" width="560" height="160" rx="8" fill="#fbf7f0" stroke="#c9a46a"/>
+    <rect x="610" y="240" width="560" height="160" rx="8" fill="#eef7ee" stroke="#4d8a4d"/>
+    <rect x="30"  y="420" width="560" height="170" rx="8" fill="#fdf3e7" stroke="#c98a3a"/>
+    <rect x="610" y="420" width="560" height="170" rx="8" fill="#f3eefb" stroke="#7d62b0"/>
+  </g>
+  <g>
+    <text x="46" y="90" font-weight="bold">第1部　環境とデータを用意する</text>
+    <text x="46" y="120">ユーザー KOMOREBI、Graph Studio</text>
+    <text x="46" y="146">表 9 つ（口座・送金・顧客・国・名義・端末・</text>
+    <text x="46" y="170">ログイン・調査案件・調査メモ）と主キー・外部キー</text>
+
+    <text x="626" y="90" font-weight="bold">第2部　SQL/PGQ で送金のつながりをたどる</text>
+    <text x="626" y="120">BANK_GRAPH、BANK_INVESTIGATION_GRAPH</text>
+    <text x="626" y="146">GRAPH_TABLE のパターン、可変長の経路</text>
+    <text x="626" y="170">送金の輪（218・312・666 ほか）、共用端末</text>
+
+    <text x="46" y="270" font-weight="bold">第3部　Graph Studio で見る・描く</text>
+    <text x="46" y="300">モデラーで ACCOUNT_DEVICE_GRAPH</text>
+    <text x="46" y="326">ノートブック、可視化の調整、共有と書き出し</text>
+
+    <text x="626" y="270" font-weight="bold">第4部　グラフ・アルゴリズム</text>
+    <text x="626" y="300">PageRank、コミュニティ検出、連結成分、最短経路</text>
+    <text x="626" y="326">DeepWalk の埋め込み、結果を表に戻す</text>
+
+    <text x="46" y="450" font-weight="bold">第5部　RDF ナレッジグラフで推論する</text>
+    <text x="46" y="480">BANK_RISK_KG、SPARQL、AML オントロジー</text>
+    <text x="46" y="506">OWL 2 RL の推論で高リスクの顧客 16 人</text>
+    <text x="46" y="532">表を RDF として見る（R2RML の RDF ビュー）</text>
+
+    <text x="626" y="450" font-weight="bold">第6部　生成 AI とグラフをつなぐ</text>
+    <text x="626" y="480">Select AI（表とグラフへの日本語の問い）</text>
+    <text x="626" y="506">TRANSFER_EMBEDDINGS とベクトル検索</text>
+    <text x="626" y="532">GraphRAG の知識グラフ CASE_KG</text>
+    <text x="626" y="558">AI エージェント AML_INVESTIGATION_TEAM</text>
+  </g>
+</svg>

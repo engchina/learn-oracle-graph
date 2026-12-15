@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif" font-size="17" fill="#222">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="560" fill="#fff"/>
+
+  <!-- 依頼 -->
+  <rect x="30" y="40" width="250" height="110" rx="8" fill="#fde2e0" stroke="#c0392b" stroke-width="2"/>
+  <text x="46" y="70" font-weight="bold">依頼（user_prompt）</text>
+  <text x="46" y="100" font-size="15">口座387に送金している顧客の</text>
+  <text x="46" y="122" font-size="15">うち、架空の高リスク国に住む</text>
+  <text x="46" y="144" font-size="15">のは誰か…（RUN_TEAM）</text>
+
+  <!-- チーム -->
+  <rect x="340" y="30" width="520" height="300" rx="10" fill="#fbfbfb" stroke="#888" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="356" y="58" font-weight="bold">チーム AML_INVESTIGATION_TEAM（sequential）</text>
+  <rect x="370" y="80" width="460" height="100" rx="8" fill="#f3eefb" stroke="#7d62b0" stroke-width="2"/>
+  <text x="386" y="108" font-weight="bold">エージェント AML_INVESTIGATOR</text>
+  <text x="386" y="136" font-size="15">役割：金融犯罪対策室の調査員</text>
+  <text x="386" y="160" font-size="15">プロファイル KOMOREBI_AI（openai.gpt-oss-120b）</text>
+  <rect x="370" y="200" width="460" height="110" rx="8" fill="#eef4fb" stroke="#3b6ea5" stroke-width="2"/>
+  <text x="386" y="228" font-weight="bold">タスク AML_INVESTIGATION_TASK</text>
+  <text x="386" y="256" font-size="15">2 つの道具で調べ、結果を突き合わせて</text>
+  <text x="386" y="278" font-size="15">根拠付きで答える（依頼は {query} に入る）</text>
+  <text x="386" y="300" font-size="15" fill="#555">道具：RISKY_SENDERS_TOOL、CASE_NOTES_TOOL</text>
+
+  <!-- 道具 -->
+  <rect x="920" y="40" width="250" height="130" rx="8" fill="#fbf7f0" stroke="#c9a46a" stroke-width="2"/>
+  <text x="936" y="68" font-weight="bold">RISKY_SENDERS_TOOL</text>
+  <text x="936" y="96" font-size="15">関数 RISKY_SENDERS</text>
+  <text x="936" y="120" font-size="15">GRAPH_TABLE で</text>
+  <text x="936" y="142" font-size="15">BANK_INVESTIGATION_GRAPH</text>
+  <text x="936" y="164" font-size="15">をたどる（第24章）</text>
+  <rect x="920" y="200" width="250" height="130" rx="8" fill="#eef7ee" stroke="#4d8a4d" stroke-width="2"/>
+  <text x="936" y="228" font-weight="bold">CASE_NOTES_TOOL</text>
+  <text x="936" y="256" font-size="15">関数 CASE_NOTES_SEARCH</text>
+  <text x="936" y="280" font-size="15">知識グラフ CASE_KG で</text>
+  <text x="936" y="302" font-size="15">調査メモを検索（第25章）</text>
+
+  <g stroke="#555" stroke-width="2.2" fill="none">
+    <path d="M282,95 L366,120" marker-end="url(#a)"/>
+    <path d="M600,182 L600,196" marker-end="url(#a)"/>
+    <path d="M832,240 C875,240 880,110 916,105" marker-end="url(#a)"/>
+    <path d="M832,265 L916,265" marker-end="url(#a)"/>
+  </g>
+
+  <!-- 結果 -->
+  <rect x="340" y="390" width="520" height="140" rx="8" fill="#fdf3e7" stroke="#c98a3a" stroke-width="2"/>
+  <text x="356" y="420" font-weight="bold">報告（RUN_TEAM の戻り値）</text>
+  <text x="356" y="450" font-size="15">送金元口座 162、ニシムラ ダイキ、架空の高リスク国、ELEVATED</text>
+  <text x="356" y="476" font-size="15">調査メモ：届出住所を XY に移したと申し出ている…</text>
+  <text x="356" y="512" font-size="15" fill="#555">道具を呼んだ記録は USER_AI_AGENT_TOOL_HISTORY に残る</text>
+  <path d="M600,332 L600,386" stroke="#555" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+</svg>
