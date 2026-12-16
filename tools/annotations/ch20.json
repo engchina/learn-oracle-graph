@@ -29,5 +29,49 @@
         "badge": "right"
       }
     ]
+  },
+  "ch20/03_restart.png": {
+    "boxes": [
+      {
+        "box": [
+          26,
+          141,
+          112,
+          170
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          544,
+          241,
+          630,
+          288
+        ],
+        "badge": "top"
+      }
+    ]
+  },
+  "ch20/04_sem-match.png": {
+    "boxes": [
+      {
+        "box": [
+          30,
+          366,
+          664,
+          664
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          230,
+          890,
+          1516,
+          1140
+        ],
+        "badge": "topleft"
+      }
+    ]
   }
 }
