@@ -1,8 +1,8 @@
 # 手を動かして学ぶ Oracle Graph
 
-**こもれび銀行の不正送金を、SQL/PGQ・Graph Studio・RDF でたどる日本語ハンズオン（執筆中）**
+**こもれび銀行の不正送金を、SQL/PGQ・Graph Studio・RDF でたどる日本語ハンズオン**
 
-> **注意　執筆中です。** 全 26 章の本文を書き終え、画面と結果を見直しています。構成と規約は [design/](design/README.md) にあります。
+全 26 章です。B5 判の PDF は [book/learn-oracle-graph-ja.pdf](book/learn-oracle-graph-ja.pdf) にあります。手順と結果は、2026 年 12 月に Oracle Autonomous AI Database（26ai）と Graph Studio の実機で確かめたものです。画面の表示や生成 AI の回答は、版や時期によって変わることがあります。構成と規約は [design/](design/README.md) にあります。
 
 ## はじめに
 
