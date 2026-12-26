@@ -4,18 +4,18 @@
   <text x="30" y="36" font-weight="bold" font-size="18">同じ事実「ニシムラ ダイキは架空の高リスク国に住む」を 2 つの形で書く</text>
   <rect x="30" y="60" width="550" height="390" rx="10" fill="#f6f8fb" stroke="#9aa8bb" stroke-width="1.5"/>
   <text x="46" y="90" font-weight="bold">プロパティ・グラフ（第2〜4部、第6部）</text>
-  <rect x="44" y="130" width="236" height="120" rx="12" fill="#fbf7f0" stroke="#c9a46a" stroke-width="2"/>
+  <rect x="44" y="130" width="206" height="120" rx="12" fill="#fbf7f0" stroke="#c9a46a" stroke-width="2"/>
   <text x="58" y="158" font-weight="bold">頂点（CUSTOMER）</text>
   <text x="58" y="186" font-size="14">CUSTOMER_ID: C0296</text>
   <text x="58" y="210" font-size="14">FULL_NAME: ニシムラ ダイキ</text>
   <text x="58" y="234" font-size="14">RISK_SCORE: …</text>
-  <rect x="340" y="130" width="226" height="120" rx="12" fill="#f3eefb" stroke="#7d62b0" stroke-width="2"/>
-  <text x="352" y="158" font-weight="bold">頂点（COUNTRY）</text>
-  <text x="352" y="186" font-size="14">COUNTRY_CODE: XY</text>
-  <text x="352" y="210" font-size="14">COUNTRY_NAME: 架空の高リスク国</text>
-  <text x="352" y="234" font-size="14">RISK_CLASS: ELEVATED</text>
-  <path d="M282,190 L336,190" stroke="#555" stroke-width="2.2" marker-end="url(#a)"/>
-  <text x="309" y="178" text-anchor="middle" font-size="12" font-weight="bold">RESIDES_IN</text>
+  <rect x="318" y="130" width="250" height="120" rx="12" fill="#f3eefb" stroke="#7d62b0" stroke-width="2"/>
+  <text x="330" y="158" font-weight="bold">頂点（COUNTRY）</text>
+  <text x="330" y="186" font-size="14">COUNTRY_CODE: XY</text>
+  <text x="330" y="210" font-size="14">COUNTRY_NAME: 架空の高リスク国</text>
+  <text x="330" y="234" font-size="14">RISK_CLASS: ELEVATED</text>
+  <path d="M252,190 L314,190" stroke="#555" stroke-width="2.2" marker-end="url(#a)"/>
+  <text x="284" y="178" text-anchor="middle" font-size="11" font-weight="bold">RESIDES_IN</text>
   <text x="46" y="300" font-size="15">・頂点と辺に「ラベル」（CUSTOMER、RESIDES_IN）</text>
   <text x="46" y="326" font-size="15">・頂点と辺に「プロパティ」（名前と値の組）を持たせる</text>
   <text x="46" y="352" font-size="15">・既存の表から作り、SQL の GRAPH_TABLE で照会する</text>

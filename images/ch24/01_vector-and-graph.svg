@@ -16,8 +16,8 @@
   <g font-size="15">
     <circle cx="245" cy="205" r="8" fill="#3b6ea5"/><text x="258" y="210">ギフトカード代金 0.373</text>
     <circle cx="140" cy="230" r="8" fill="#3b6ea5"/><text x="44" y="290">プリペイドカードの買取 0.443</text>
-    <circle cx="330" cy="120" r="8" fill="#8aa6c8"/><text x="345" y="125">旅行代金 0.554</text>
-    <circle cx="380" cy="300" r="8" fill="#8aa6c8"/><text x="330" y="328">電子マネーのチャージ代行 0.614</text>
+    <circle cx="400" cy="120" r="8" fill="#8aa6c8"/><text x="415" y="125">旅行代金 0.554</text>
+    <circle cx="380" cy="300" r="8" fill="#8aa6c8"/><text x="308" y="328">電子マネーのチャージ代行 0.614</text>
     <circle cx="110" cy="360" r="8" fill="#ccd6e3"/><text x="60" y="390">家賃 0.737</text>
     <circle cx="460" cy="390" r="8" fill="#ccd6e3"/><text x="400" y="420">光熱費の精算 0.774</text>
   </g>

@@ -70,7 +70,7 @@
           1546,
           253
         ],
-        "badge": "bottom"
+        "badge": "left"
       },
       {
         "box": [
@@ -88,7 +88,7 @@
           1000,
           1168
         ],
-        "badge": "right"
+        "badge": "left"
       }
     ]
   },
