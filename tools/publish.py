@@ -27,7 +27,7 @@ PARTS = [("環境とデータを用意する", "01-setup"), ("SQL/PGQ で送金�
          ("RDF ナレッジグラフで規則から推論する", "05-rdf"), ("生成 AI とグラフをつなぐ", "06-genai")]
 # 部の説明。design/01-章立て.md の部構成（案）と同じ並び。章立てが決まったら直す
 PART_NOTES = [
-    "no.1-production-ready-suite が作った Autonomous AI Database に、こもれび銀行の口座と送金のデータを載せます。",
+    "Autonomous AI Database に演習用のユーザーを作り、こもれび銀行の口座と送金のデータを載せます。",
     "CREATE PROPERTY GRAPH と GRAPH_TABLE で、送金の多段のつながりと循環を SQL だけでたどります。",
     "Graph Studio のモデラー、ノートブック、可視化で、同じグラフを画面から作り、見て、調べます。",
     "PageRank、コミュニティ検出、最短経路などのアルゴリズムで、調べるべき口座の候補を絞ります。",

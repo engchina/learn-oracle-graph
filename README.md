@@ -22,7 +22,7 @@
 
 ## 本書の環境
 
-[no.1-production-ready-suite](https://github.com/engchina/no.1-production-ready-suite) のスタックが作る Oracle Autonomous AI Database（OCI の大阪リージョン）を使います。詳しくは [design/03-環境と前提.md](design/03-環境と前提.md) にあります。
+Oracle Autonomous AI Database（26ai）を一つ使います。用意するものは第1章の Step 5 に、データベースの用意のしかたは第2章にあります。画面と結果は、OCI の大阪リージョンに [no.1-production-ready-suite](https://github.com/engchina/no.1-production-ready-suite) のスタックで作ったデータベースで確かめました。
 
 ## 目次
 
